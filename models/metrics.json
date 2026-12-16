@@ -1,0 +1,13 @@
+{
+  "accuracy": 0.9846,
+  "precision": 0.9842,
+  "recall": 0.9862,
+  "f1": 0.9852,
+  "false_positive_rate": 0.0172,
+  "confusion_matrix": {
+    "tn": 7783,
+    "fp": 136,
+    "fn": 118,
+    "tp": 8461
+  }
+}
